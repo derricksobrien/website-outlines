@@ -1,0 +1,26 @@
+# Jekyll Configuration for GitHub Pages
+title: Course Outlines
+description: A collection of course outlines and syllabi
+baseurl: /outlines
+url: https://derricksobrien.github.io
+author: Derrick O'Brien
+email: your.email@example.com
+
+# Theme (remove or comment out if you want to use default)
+# theme: jekyll-theme-cayman
+
+# Markdown processor
+markdown: kramdown
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Exclude from processing
+exclude:
+  - .gitignore
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
